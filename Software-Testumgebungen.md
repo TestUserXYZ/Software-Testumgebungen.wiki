@@ -7,19 +7,19 @@ Dieser Abbildung zeigt den Entwicklungs-und Testprozess Schritt für Schritt und
 
 ## Implementierung
 
-Sie werden mit dieser Wiki lernen wie man sein Java Projekt mit hilfe von JUnit testet, mit GitHub verbindet und anschließen mit Jenkibs die Versionierung durchführt.
+Sie werden mit dieser Wiki lernen wie man sein Java Projekt mit hilfe von JUnit testet, mit GitHub Versioniert und anschließen mit Jenkins die Änderungsmanagement durchführt.
 
 * **Schritt 1**: Anforderungen Ermittel und Dokumentieren <br/>
-rgerbrb
+aaaaaaaaaaaaaaaaa
 
-* **Schritt 2**: Anforderungen Ermittel und Dokumentieren <br/>
-rgerbrb
+* **Schritt 2**: Anforderungen Implementieren und Testen <br/>
+aaaaaaaaaaaaaaaaaaaa
 
-* **Schritt 3**: Anforderungen Ermittel und Dokumentieren <br/>
-rgerbrb
+* **Schritt 3**: Versionierung (Github) <br/>
+aaaaaaaaaaaaaa
 
-* **Schritt 4**: Anforderungen Ermittel und Dokumentieren <br/>
-rgerbrb
+* **Schritt 4**: Build-und Änderungsmanagement (Jenkins) <br/>
+aaaaaaaaaaaa
 
 
 
