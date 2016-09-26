@@ -51,8 +51,21 @@ Um Jenkins zu nutzen geben Sie in den Browser "Ihr-IP-Adresse:8080" (IP-Adresse 
 
 ![](https://i.imgsafe.org/91b0a4cca9.png)
 
+Mit "SignIn" ein neue Benutzer anlegen, und auf "New Item" klicken und dann "Freestyle Project" auswählen.
+
+![](https://i.imgsafe.org/923853d9b4.png)
+
+Jetzt "GiHub Project" auswählen und die gefraghten Informationen eingeben.
+
+![](https://i.imgsafe.org/92385c2950.png)
+
+Runter scrollen und "Git" auswählen. Hier müssen sie auf "Add" das GitHub Accountname und Password eingeben und speichern.
+
+![](https://i.imgsafe.org/9238657056.png)
+
+
                                                
-Damit eröglicht Jenkins eine effektive Änderungsmanagement.
+Damit ermöglicht Jenkins eine effektive Änderungsmanagement.
 
 ## Quellen
 
