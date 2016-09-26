@@ -47,8 +47,12 @@ Das Projekt und die zugehörigen Dateien sind jetzt mit GitHub geteilt worden, d
 
 * **Schritt 4**: Build-und Änderungsmanagement (Jenkins CI-Server, GitHub) <br/>
 Durch Jenkins kann man den Projektstatus stets überwachen. Dank das Ampelsystem kann man sofort sehen ob ein Build erfolgreich oder fehlgeschlagen war. Um Änderungen des Projekte zu dokumentieren und verfolgen wird jeder Änderung des Projektes in GitHub oder Eclipse mit relevanten Daten wie Name, Uhrzeit, Datum usw. dokumentiert.
+Um Jenkins zu nutzen geben Sie in den Browser "Ihr-IP-Adresse:8080" (IP-Adresse des Ubuntu Servers: 141.28.73.53).
+
+![](https://i.imgsafe.org/91b0a4cca9.png)
 
                                                
+Damit eröglicht Jenkins eine effektive Änderungsmanagement.
 
 ## Quellen
 
@@ -58,6 +62,6 @@ Durch Jenkins kann man den Projektstatus stets überwachen. Dank das Ampelsystem
 * http://junit.org/junit4/
 * https://maven.apache.org/
 * https://eclipse.org/
-                                                                            Sardor Tarik, AIB
+                                                                          
 _____________________________________________________________________________________________
 _____________________________________________________________________________________________
