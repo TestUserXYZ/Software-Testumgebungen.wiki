@@ -36,7 +36,13 @@ Auf dem Projekt: **Rechtsklick -> Team -> Share Project**:
 
 ![](https://i.imgsafe.org/8f3e78ddd6.png)
 
-dann auf: **Git -> Create Repository -> Finish**. Nachdem die Repository erstell wurde, müssen wir das erste "Commit" durchführen: **Rechtsklick -> Team -> Commit**
+dann auf: **Git -> Create Repository -> Finish**. Nachdem die Repository erstell wurde, müssen wir das erste "**Commit**" durchführen: **Rechtsklick -> Team -> Commit**. Hier bitte die gewünschten Dateien auswählen ("gitignore" Dateien nicht auswählen) und Kommentieren, anschließend auf **Commit** klicken. 
+Jetzt mit **Rechtsklick -> Team -> Show in Repositories View** können Sie die Geteilte Dateien ansehen. Um den "**Push**" zu konfigurieren, Rechtsklick auf das Ordner "**Remote**" und "**Create Remote**" auswählen. Einfach auf "Ok" klicken und für URI auf "Change" klicken.
+
+![](https://i.imgsafe.org/8ffcfa369f.png)
+
+Für URI bitte das **Link **für das GitHub Repository eingeben (Schritt 1), sowie **Benutzername** und **Password **(GitHub Account).
+
 
 * **Schritt 4**: Build-und Änderungsmanagement (Jenkins) <br/>
 aaaaaaaaaaaa
