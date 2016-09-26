@@ -9,13 +9,13 @@ Dieser Abbildung zeigt den Entwicklungs-und Testprozess Schritt für Schritt und
 
 Sie werden mit dieser Wiki lernen wie man ein Java Projekt mit hilfe von **JUnit testet**, mit **GitHub Versioniert** und anschließen mit **Jenkins die Änderungsmanagement durchführt**. 
 
-* **Schritt 1**: Anforderungen Ermittel und Dokumentieren <br/>
+* **Schritt 1**: Anforderungen Ermittel und Dokumentieren (GitHub) <br/>
 Die Webanwendung **GitHub** bietet für jedes angelegtes Projekt ein **Wiki**, was sehr wichtig für jeglicher Form der Dokumentation ist (Dokumentation der Anforderungen usw.). 
 Erstellen Sie jetzt ein GitHub Repository mit ein Projekt (GitHub Projektname soll das gleiche wie das Eclipse Projektname sein) und schreiben Sie die dazugehörigen Projektanforderungen in der Wiki. Gleich nach der Erstellung von der Repository, wird ein **HTTPS/SSH Link** erscheinen. Notieren Sie den Link, da es später für die Integration von Eclipse Projekt notwendig sein wird.
 
 ![](https://i.imgsafe.org/8ec77bf253.png)
 
-* **Schritt 2**: Anforderungen Implementieren und Testen <br/>
+* **Schritt 2**: Anforderungen Implementieren und Testen (Eclipse, JUnit) <br/>
 Nach Ermittlung von Anforderungen und Dokumentation des Projekts, müssen die implementiert werden. Dafür benötigen man Sie die Entwicklungsumgebung **Ecplise** zu benutzen. 
 In Eclipse müssen für jedes Projekt, **Apache Maven** und das Testtool **JUnit** integriert werden.
 Um ein neuen Maven Projekt zu erstellen: **-> File -> New -> Other -> Maven Project**.
@@ -30,7 +30,7 @@ Gegebenfalls uberprüfen ob **Java Development Kit** und **Java Runtime Environm
 
 Um ein JUnit Test durchzuführen, das Package JUnit im Projekt Importieren: **import org.junit.*** , und **@Test** vor der gewünschte Funktion hinschreiben (**Window -> Show View -> Other -> Java -> JUnit**)
 
-* **Schritt 3**: Versionierung (Github) <br/>
+* **Schritt 3**: Versionierung (Eclipse, Github) <br/>
 Das erstellte Maven-Projekt muss jetzt mit dem GitHub Server geteilt werden, um die Versionierung zu ermöglichen.
 Auf dem Projekt: **Rechtsklick -> Team -> Share Project**:
 
@@ -45,7 +45,7 @@ Für URI bitte das **Link** für das GitHub Repository eingeben (Schritt 1), **H
 Wenn Sie jetzt auf Ihre Github Repository zugreifen werden Sie das neulich gepushtes Projekt finden. 
 Das Projekt und die zugehörigen Dateien sind jetzt mit GitHub geteilt worden, dass ermöglicht auf das Projekt Inhalte über GitHub zuzugreifen, die Versionierung des Projektes zu pflegen, Änderung an Code vorzunehmen und das Wiki zu aktualisieren.
 
-* **Schritt 4**: Build-und Änderungsmanagement (Jenkins CI-Server) <br/>
+* **Schritt 4**: Build-und Änderungsmanagement (Jenkins CI-Server, GitHub) <br/>
 
 
 
