@@ -41,7 +41,8 @@ Jetzt mit **Rechtsklick -> Team -> Show in Repositories View** können Sie die G
 
 ![](https://i.imgsafe.org/8ffcfa369f.png)
 
-Für URI bitte das **Link **für das GitHub Repository eingeben (Schritt 1), Host: github.com, sowie **Benutzername** und **Password **(GitHub Account).
+Für URI bitte das **Link** für das GitHub Repository eingeben (Schritt 1), **Host: github.com**, sowie **Benutzername** und **Password** (GitHub Account). Anschließend auf **Finish** und **Push** klicken.
+Wenn Sie jetzt auf Ihre Github Repository zugreifen werden Sie das neulich gepushtes Projekt finden. Das Projekt und die zugehörigen Dateien können beliebig geändert und Protokollier werden.
 
 
 * **Schritt 4**: Build-und Änderungsmanagement (Jenkins) <br/>
