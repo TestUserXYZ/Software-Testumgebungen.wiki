@@ -25,6 +25,9 @@ Gegebenfalls uberprüfen ob **Java Development Kit** und **Java Runtime Environm
 
 ![](https://i.imgsafe.org/8df2586b61.png)
 
+Um ein JUnit Test durchzuführen, das Package JUnit im Projekt Importieren: **import org.junit.*** , und **@Test** vor den zu Testenden Funktion hinschreiben
+
+
 * **Schritt 3**: Versionierung (Github) <br/>
 aaaaaaaaaaaaaa
 
