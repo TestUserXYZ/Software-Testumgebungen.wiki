@@ -41,7 +41,7 @@ Jetzt mit **Rechtsklick -> Team -> Show in Repositories View** können Sie die G
 
 ![](https://i.imgsafe.org/8ffcfa369f.png)
 
-Für URI bitte das **Link **für das GitHub Repository eingeben (Schritt 1), sowie **Benutzername** und **Password **(GitHub Account).
+Für URI bitte das **Link **für das GitHub Repository eingeben (Schritt 1), Host: github.com, sowie **Benutzername** und **Password **(GitHub Account).
 
 
 * **Schritt 4**: Build-und Änderungsmanagement (Jenkins) <br/>
