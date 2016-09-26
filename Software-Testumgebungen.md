@@ -11,7 +11,7 @@ Sie werden mit dieser Wiki lernen wie man ein Java Projekt mit hilfe von **JUnit
 
 * **Schritt 1**: Anforderungen Ermittel und Dokumentieren <br/>
 Die Webanwendung **GitHub** bietet für jedes angelegtes Projekt ein **Wiki**, was sehr wichtig für jeglicher Form der Dokumentation ist (Dokumentation der Anforderungen usw.). 
-Erstellen Sie jetzt ein GitHub Repository mit ein Projekt und schreiben Sie die Projektanforderungen in der Wiki. Gleich nach der Erstellung von der Repository, wird ein **HTTPS/SSH Link** erscheinen. Notieren Sie den Link, da es später für die Integration von Eclipse Projekt notwendig sein wird.
+Erstellen Sie jetzt ein GitHub Repository mit ein Projekt (GitHub Projektname soll das gleiche wie das Eclipse Projektname sein) und schreiben Sie die dazugehörigen Projektanforderungen in der Wiki. Gleich nach der Erstellung von der Repository, wird ein **HTTPS/SSH Link** erscheinen. Notieren Sie den Link, da es später für die Integration von Eclipse Projekt notwendig sein wird.
 
 ![](https://i.imgsafe.org/8ec77bf253.png)
 
