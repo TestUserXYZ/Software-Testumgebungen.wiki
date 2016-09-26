@@ -7,13 +7,14 @@ Dieser Abbildung zeigt den Entwicklungs-und Testprozess Schritt für Schritt und
 
 ## Implementierung
 
-Sie werden mit dieser Wiki lernen wie man sein Java Projekt mit hilfe von JUnit testet, mit GitHub Versioniert und anschließen mit Jenkins die Änderungsmanagement durchführt.
+Sie werden mit dieser Wiki lernen wie man ein Java Projekt mit hilfe von **JUnit testet**, mit **GitHub Versioniert** und anschließen mit **Jenkins die Änderungsmanagement durchführt**.
 
 * **Schritt 1**: Anforderungen Ermittel und Dokumentieren <br/>
-aaaaaaaaaaaaaaaaa
+Die Webanwendung **GitHub** bietet für jedes angelegtes Projekt ein **Wiki**, was sehr wichtig für jeglicher Form der Dokumentation ist (Dokumentation der Anforderungen usw.)
 
 * **Schritt 2**: Anforderungen Implementieren und Testen <br/>
-aaaaaaaaaaaaaaaaaaaa
+Nach Ermittlung von Anforderungen und Dokumentation des Projekts, müssen die implementiert werden. Dafür benötigen man Sie die Entwicklungsumgebung **Ecplise** zu benutzen. In Eclipse sind **Apache Maven** und das Testtool **JUnit** schon Installiert/Integriert.
+
 
 * **Schritt 3**: Versionierung (Github) <br/>
 aaaaaaaaaaaaaa
@@ -25,7 +26,7 @@ aaaaaaaaaaaa
 
 ## Quellen
 
-* Samuel Hille - "Software-Testumgebungen für Infomatiklabore" - Bachelorarbeit in SPB WS 15/16
+* Samuel Hille - "Software-Testumgebungen für Infomatiklabore" - Bachelorarbeit SPB WS 15/16
 * https://github.com/
 * https://jenkins.io/
 * http://junit.org/junit4/
