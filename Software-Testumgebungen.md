@@ -51,7 +51,7 @@ Um Jenkins zu nutzen geben Sie in den Browser "**Ihr-IP-Adresse:8080**" (IP-Adre
 
 ![](https://i.imgsafe.org/91b0a4cca9.png)
 
-Mit "**SignIn**" ein neue Benutzer anlegen, und auf "**New Item**" klicken und dann "**Freestyle Project**" auswählen.
+Mit "**Sign Up**" ein neue Benutzer anlegen, und auf "**New Item**" klicken und dann "**Freestyle Project**" auswählen.
 
 ![](https://i.imgsafe.org/923853d9b4.png)
 
