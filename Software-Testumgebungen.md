@@ -46,9 +46,9 @@ Wenn Sie jetzt auf Ihre Github Repository zugreifen werden Sie das neulich gepus
 Das Projekt und die zugehörigen Dateien sind jetzt mit GitHub geteilt worden, dass ermöglicht auf das Projekt Inhalte über GitHub zuzugreifen, die Versionierung des Projektes zu pflegen, Änderung an Code vorzunehmen und das Wiki zu aktualisieren.
 
 * **Schritt 4**: Build-und Änderungsmanagement (Jenkins CI-Server, GitHub) <br/>
+Durch Jenkins kann man den Projektstatus stets überwachen. Dank das Ampelsystem kann man sofort sehen ob ein Build erfolgreich oder fehlgeschlagen war. Um Änderungen des Projekte zu dokumentieren und verfolgen wird jeder Änderung des Projektes in GitHub oder Eclipse mit relevanten Daten wie Name, Uhrzeit, Datum usw. dokumentiert.
 
-
-
+                                               
 
 ## Quellen
 
@@ -58,6 +58,6 @@ Das Projekt und die zugehörigen Dateien sind jetzt mit GitHub geteilt worden, d
 * http://junit.org/junit4/
 * https://maven.apache.org/
 * https://eclipse.org/
-
+                                                                            Sardor Tarik, AIB
 _____________________________________________________________________________________________
 _____________________________________________________________________________________________
