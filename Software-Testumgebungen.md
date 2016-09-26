@@ -47,25 +47,26 @@ Das Projekt und die zugehörigen Dateien sind jetzt mit GitHub geteilt worden, d
 
 * **Schritt 4**: Build-und Änderungsmanagement (Jenkins CI-Server, GitHub) <br/>
 Durch Jenkins kann man den Projektstatus stets überwachen. Dank das Ampelsystem kann man sofort sehen ob ein Build erfolgreich oder fehlgeschlagen war. Um Änderungen des Projekte zu dokumentieren und verfolgen wird jeder Änderung des Projektes in GitHub oder Eclipse mit relevanten Daten wie Name, Uhrzeit, Datum usw. dokumentiert.
-Um Jenkins zu nutzen geben Sie in den Browser "Ihr-IP-Adresse:8080" (IP-Adresse des Ubuntu Servers: 141.28.73.53).
+Um Jenkins zu nutzen geben Sie in den Browser "**Ihr-IP-Adresse:8080**" (IP-Adresse des Ubuntu Servers: 141.28.73.53).
 
 ![](https://i.imgsafe.org/91b0a4cca9.png)
 
-Mit "SignIn" ein neue Benutzer anlegen, und auf "New Item" klicken und dann "Freestyle Project" auswählen.
+Mit "**SignIn**" ein neue Benutzer anlegen, und auf "**New Item**" klicken und dann "**Freestyle Project**" auswählen.
 
 ![](https://i.imgsafe.org/923853d9b4.png)
 
-Jetzt "GiHub Project" auswählen und die gefraghten Informationen eingeben.
+Jetzt "**GiHub Project**" auswählen und die gefraghten Informationen eingeben.
 
 ![](https://i.imgsafe.org/92385c2950.png)
 
-Runter scrollen und "Git" auswählen. Hier müssen sie auf "Add" das GitHub Accountname und Password eingeben und speichern.
+Runter scrollen und "**Git**" auswählen. Hier müssen sie auf "**Add**" das GitHub Accountname und Password eingeben und speichern.
 
 ![](https://i.imgsafe.org/9238657056.png)
 
+Jetzt haben sie Ihre GitHub Repository mit Jenkins verbunden. Sie müssen anschiebend auf "**Build Now**" klicken um das Erste Build-version zu erstellen.
 
                                                
-Damit ermöglicht Jenkins eine effektive Änderungsmanagement.
+Damit ermöglicht Jenkins eine effektive **Änderungsmanagement**.
 
 ## Quellen
 
