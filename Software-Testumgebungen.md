@@ -13,8 +13,17 @@ Sie werden mit dieser Wiki lernen wie man ein Java Projekt mit hilfe von **JUnit
 Die Webanwendung **GitHub** bietet für jedes angelegtes Projekt ein **Wiki**, was sehr wichtig für jeglicher Form der Dokumentation ist (Dokumentation der Anforderungen usw.)
 
 * **Schritt 2**: Anforderungen Implementieren und Testen <br/>
-Nach Ermittlung von Anforderungen und Dokumentation des Projekts, müssen die implementiert werden. Dafür benötigen man Sie die Entwicklungsumgebung **Ecplise** zu benutzen. In Eclipse sind **Apache Maven** und das Testtool **JUnit** schon Installiert/Integriert.
+Nach Ermittlung von Anforderungen und Dokumentation des Projekts, müssen die implementiert werden. Dafür benötigen man Sie die Entwicklungsumgebung **Ecplise** zu benutzen. 
+In Eclipse müssen für jedes Projekt, **Apache Maven** und das Testtool **JUnit** integriert werden.
+Um ein neuen Maven Projekt zu erstellen: **-> File -> New -> Other -> Maven Project**.
+Nun brauchen Sie den Java Build Path anzugeben: **Rechtsklick auf das Projketordner -> Properties -> Java Build Path**, hier auf **Add External JARs/Add Lybraries** klicken und die JUnit Library auswählen.
 
+![](https://i.imgsafe.org/8deabc2651.png)
+
+Gegebenfalls uberprüfen ob **Java Development Kit** und **Java Runtime Environment** integriert sind: 
+**Rechtsklick auf das Projketordner -> Properties -> Project Facets**.
+
+![](https://i.imgsafe.org/8df2586b61.png)
 
 * **Schritt 3**: Versionierung (Github) <br/>
 aaaaaaaaaaaaaa
