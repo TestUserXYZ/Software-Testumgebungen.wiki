@@ -13,6 +13,8 @@ Sie werden mit dieser Wiki lernen wie man ein Java Projekt mit hilfe von **JUnit
 Die Webanwendung **GitHub** bietet für jedes angelegtes Projekt ein **Wiki**, was sehr wichtig für jeglicher Form der Dokumentation ist (Dokumentation der Anforderungen usw.). 
 Erstellen Sie jetzt ein GitHub Repository mit ein Projekt und schreiben Sie die Projektanforderungen in der Wiki. Gleich nach der Erstellung von der Repository, wird ein **HTTPS/SSH Link** erscheinen. Notieren Sie den Link, da es später für die Integration von Eclipse Projekt notwendig sein wird.
 
+![](https://i.imgsafe.org/8ec77bf253.png)
+
 * **Schritt 2**: Anforderungen Implementieren und Testen <br/>
 Nach Ermittlung von Anforderungen und Dokumentation des Projekts, müssen die implementiert werden. Dafür benötigen man Sie die Entwicklungsumgebung **Ecplise** zu benutzen. 
 In Eclipse müssen für jedes Projekt, **Apache Maven** und das Testtool **JUnit** integriert werden.
@@ -29,8 +31,12 @@ Gegebenfalls uberprüfen ob **Java Development Kit** und **Java Runtime Environm
 Um ein JUnit Test durchzuführen, das Package JUnit im Projekt Importieren: **import org.junit.*** , und **@Test** vor der gewünschte Funktion hinschreiben (**Window -> Show View -> Other -> Java -> JUnit**)
 
 * **Schritt 3**: Versionierung (Github) <br/>
-Das erstellte Maven-Projekt muss jetz mit dem GitHub Server geteilt werden, um die Versionierung zu ermöglichen.
+Das erstellte Maven-Projekt muss jetzt mit dem GitHub Server geteilt werden, um die Versionierung zu ermöglichen.
+Auf dem Projekt: **Rechtsklick -> Team -> Share Project**:
 
+![](https://i.imgsafe.org/8f3e78ddd6.png)
+
+dann auf: **Git -> Create Repository -> Finish**. Nachdem die Repository erstell wurde, müssen wir das erste "Commit" durchführen: **Rechtsklick -> Team -> Commit**
 
 * **Schritt 4**: Build-und Änderungsmanagement (Jenkins) <br/>
 aaaaaaaaaaaa
