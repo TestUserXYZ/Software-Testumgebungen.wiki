@@ -7,10 +7,11 @@ Dieser Abbildung zeigt den Entwicklungs-und Testprozess Schritt für Schritt und
 
 ## Implementierung
 
-Sie werden mit dieser Wiki lernen wie man ein Java Projekt mit hilfe von **JUnit testet**, mit **GitHub Versioniert** und anschließen mit **Jenkins die Änderungsmanagement durchführt**. Erstellen Sie jetzt ein GitHub Repository mit ein Projekt und schreiben Sie die Projektanforderungen in der Wiki. Gleich nach der Erstellung von der Repository, wird ein **HTTPS/SSH Link** erscheinen. Notieren Sie den Link, da es später für die Integration von Eclipse Projekt notwendig sein wird.
+Sie werden mit dieser Wiki lernen wie man ein Java Projekt mit hilfe von **JUnit testet**, mit **GitHub Versioniert** und anschließen mit **Jenkins die Änderungsmanagement durchführt**. 
 
 * **Schritt 1**: Anforderungen Ermittel und Dokumentieren <br/>
-Die Webanwendung **GitHub** bietet für jedes angelegtes Projekt ein **Wiki**, was sehr wichtig für jeglicher Form der Dokumentation ist (Dokumentation der Anforderungen usw.)
+Die Webanwendung **GitHub** bietet für jedes angelegtes Projekt ein **Wiki**, was sehr wichtig für jeglicher Form der Dokumentation ist (Dokumentation der Anforderungen usw.). 
+Erstellen Sie jetzt ein GitHub Repository mit ein Projekt und schreiben Sie die Projektanforderungen in der Wiki. Gleich nach der Erstellung von der Repository, wird ein **HTTPS/SSH Link** erscheinen. Notieren Sie den Link, da es später für die Integration von Eclipse Projekt notwendig sein wird.
 
 * **Schritt 2**: Anforderungen Implementieren und Testen <br/>
 Nach Ermittlung von Anforderungen und Dokumentation des Projekts, müssen die implementiert werden. Dafür benötigen man Sie die Entwicklungsumgebung **Ecplise** zu benutzen. 
