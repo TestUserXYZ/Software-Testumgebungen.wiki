@@ -59,3 +59,5 @@ Das Projekt und die zugehörigen Dateien sind jetzt mit GitHub geteilt worden, d
 * https://maven.apache.org/
 * https://eclipse.org/
 
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
