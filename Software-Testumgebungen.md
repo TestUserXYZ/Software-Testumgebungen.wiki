@@ -7,7 +7,7 @@ Dieser Abbildung zeigt den Entwicklungs-und Testprozess Schritt für Schritt und
 
 ## Implementierung
 
-Sie werden mit dieser Wiki lernen wie man ein Java Projekt mit hilfe von **JUnit testet**, mit **GitHub Versioniert** und anschließen mit **Jenkins die Änderungsmanagement durchführt**.
+Sie werden mit dieser Wiki lernen wie man ein Java Projekt mit hilfe von **JUnit testet**, mit **GitHub Versioniert** und anschließen mit **Jenkins die Änderungsmanagement durchführt**. Erstellen Sie jetzt ein GitHub Repository mit ein Projekt und schreiben Sie die Projektanforderungen in der Wiki. Gleich nach der Erstellung von der Repository, wird ein **HTTPS/SSH Link** erscheinen. Notieren Sie den Link, da es später für die Integration von Eclipse Projekt notwendig sein wird.
 
 * **Schritt 1**: Anforderungen Ermittel und Dokumentieren <br/>
 Die Webanwendung **GitHub** bietet für jedes angelegtes Projekt ein **Wiki**, was sehr wichtig für jeglicher Form der Dokumentation ist (Dokumentation der Anforderungen usw.)
@@ -25,11 +25,11 @@ Gegebenfalls uberprüfen ob **Java Development Kit** und **Java Runtime Environm
 
 ![](https://i.imgsafe.org/8df2586b61.png)
 
-Um ein JUnit Test durchzuführen, das Package JUnit im Projekt Importieren: **import org.junit.*** , und **@Test** vor den zu Testenden Funktion hinschreiben
-
+Um ein JUnit Test durchzuführen, das Package JUnit im Projekt Importieren: **import org.junit.*** , und **@Test** vor der gewünschte Funktion hinschreiben (**Window -> Show View -> Other -> Java -> JUnit**)
 
 * **Schritt 3**: Versionierung (Github) <br/>
-aaaaaaaaaaaaaa
+Das erstellte Maven-Projekt muss jetz mit dem GitHub Server geteilt werden, um die Versionierung zu ermöglichen.
+
 
 * **Schritt 4**: Build-und Änderungsmanagement (Jenkins) <br/>
 aaaaaaaaaaaa
